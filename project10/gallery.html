@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Gallery - Elite Remodeling</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Elite Remodeling</div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Project Gallery</h1>
+            <p>Explore our completed projects and see the quality of our craftsmanship</p>
+        </div>
+    </div>
+
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="kitchen">Kitchens</button>
+                <button class="filter-btn" data-filter="bathroom">Bathrooms</button>
+                <button class="filter-btn" data-filter="basement">Basements</button>
+                <button class="filter-btn" data-filter="other">Other</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="kitchen">
+                    <img src="https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Modern Kitchen Remodel">
+                    <div class="gallery-overlay">
+                        <h3>Modern Kitchen Remodel</h3>
+                        <p>Complete kitchen transformation with custom cabinets</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bathroom">
+                    <img src="https://images.pexels.com/photos/1358912/pexels-photo-1358912.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Luxury Bathroom">
+                    <div class="gallery-overlay">
+                        <h3>Luxury Master Bathroom</h3>
+                        <p>Spa-inspired bathroom with marble finishes</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="kitchen">
+                    <img src="https://images.pexels.com/photos/2724748/pexels-photo-2724748.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Contemporary Kitchen">
+                    <div class="gallery-overlay">
+                        <h3>Contemporary Kitchen</h3>
+                        <p>Open concept kitchen with island seating</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="basement">
+                    <img src="https://images.pexels.com/photos/1648768/pexels-photo-1648768.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Finished Basement">
+                    <div class="gallery-overlay">
+                        <h3>Entertainment Basement</h3>
+                        <p>Full basement finishing with bar area</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bathroom">
+                    <img src="https://images.pexels.com/photos/1457847/pexels-photo-1457847.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Modern Bathroom">
+                    <div class="gallery-overlay">
+                        <h3>Modern Guest Bathroom</h3>
+                        <p>Sleek design with walk-in shower</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="kitchen">
+                    <img src="https://images.pexels.com/photos/2089698/pexels-photo-2089698.jpeg?auto=compress&cs=tinysrgb&w=600" alt="White Kitchen">
+                    <div class="gallery-overlay">
+                        <h3>Classic White Kitchen</h3>
+                        <p>Timeless design with modern appliances</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="other">
+                    <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Living Room">
+                    <div class="gallery-overlay">
+                        <h3>Living Room Renovation</h3>
+                        <p>Open concept living space design</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="basement">
+                    <img src="https://images.pexels.com/photos/1571453/pexels-photo-1571453.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Home Office">
+                    <div class="gallery-overlay">
+                        <h3>Basement Home Office</h3>
+                        <p>Professional workspace in finished basement</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="kitchen">
+                    <img src="https://images.pexels.com/photos/1599791/pexels-photo-1599791.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Kitchen Island">
+                    <div class="gallery-overlay">
+                        <h3>Kitchen with Large Island</h3>
+                        <p>Custom island with seating for six</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bathroom">
+                    <img src="https://images.pexels.com/photos/1454804/pexels-photo-1454804.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bathroom Vanity">
+                    <div class="gallery-overlay">
+                        <h3>Double Vanity Bathroom</h3>
+                        <p>His and hers vanity with quartz tops</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="other">
+                    <img src="https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hardwood Flooring">
+                    <div class="gallery-overlay">
+                        <h3>Hardwood Floor Installation</h3>
+                        <p>Beautiful oak hardwood throughout main floor</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="kitchen">
+                    <img src="https://images.pexels.com/photos/2062426/pexels-photo-2062426.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Farmhouse Kitchen">
+                    <div class="gallery-overlay">
+                        <h3>Farmhouse Style Kitchen</h3>
+                        <p>Rustic charm with modern functionality</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Want Your Project Featured Here?</h2>
+                <p>Let's create something amazing together</p>
+                <a href="contact.html" class="btn btn-light">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Elite Remodeling</h4>
+                    <p>Transforming houses into dream homes since 2010</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#kitchen">Kitchen Remodeling</a></li>
+                        <li><a href="services.html#bathroom">Bathroom Renovation</a></li>
+                        <li><a href="services.html#basement">Basement Finishing</a></li>
+                        <li><a href="services.html#additions">Home Additions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: info@eliteremodeling.com</p>
+                    <p>Hours: Mon-Fri 8AM-6PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elite Remodeling. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
